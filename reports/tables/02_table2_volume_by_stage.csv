@@ -1,0 +1,10 @@
+,muc_ton_thuong,muc_ton_thuong,muc_ton_thuong,muc_ton_thuong,muc_ton_thuong,muc_ton_thuong,muc_benh_nhan,muc_benh_nhan,muc_benh_nhan,muc_benh_nhan,muc_benh_nhan,muc_benh_nhan
+,n,trung_vi,Q1,Q3,min,max,n,trung_vi,Q1,Q3,min,max
+Stage,,,,,,,,,,,,
+Stage IA,343,0.94,0.4,2.2,0.03,15.66,315,1.01,0.48,2.3,0.03,15.66
+Stage IB,80,2.0,0.76,7.38,0.11,252.84,63,4.11,1.28,8.72,0.25,252.84
+Stage IIA,44,2.06,0.68,7.47,0.11,80.33,43,2.33,0.7,7.5,0.11,80.33
+Stage IIB,20,1.52,0.84,4.51,0.1,97.37,18,1.6,0.81,4.72,0.1,97.37
+Stage IIIA,86,3.19,0.97,11.44,0.07,132.51,73,3.29,1.36,14.77,0.07,132.51
+Stage IIIB,16,4.69,1.25,7.99,0.21,37.3,15,4.74,1.54,9.44,0.21,37.3
+Stage IV,116,2.63,0.41,12.21,0.04,372.21,70,6.12,1.25,23.03,0.12,372.21
