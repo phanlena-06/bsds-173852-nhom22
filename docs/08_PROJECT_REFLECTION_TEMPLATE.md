@@ -18,3 +18,19 @@
 3. **Mô hình mới:** đặc trưng radiomics từ mặt nạ 3D (hình dạng, kết cấu) thay vì chỉ dùng thể tích.
 4. **Kiểm định ngoài:** trên LIDC-IDRI hoặc dữ liệu CT của bệnh viện Việt Nam, đặc biệt là người chưa từng hút thuốc.
 5. **Chuyển giao:** công bố dạng bài báo ngắn (Tạp chí Y học Việt Nam) và biên soạn Case Study giảng dạy về lỗi lặp giả (`reports/CASE_STUDY.md`).
+
+## 3. Tiến trình dự án
+
+> **Nhóm điền các dòng đánh dấu *(nhóm điền)* bằng mốc thời gian và việc đã làm thật.** Nếu có tệp nháp cũ (bản Excel đầu tiên, ghi chú đọc bài báo, đề cương), đưa vào repo để làm bằng chứng. Xoá dòng nào không đúng.
+
+| Thời gian | Công việc | Người thực hiện | Dùng AI? |
+|---|---|---|---|
+| Tháng 10/2026 – tuần … | Nhận đề, tìm và chọn bộ dữ liệu NLSTseg và bài báo gốc *(nhóm điền)* | *(nhóm điền)* | Không |
+| Tháng 10/2026 – tuần … | Tải dữ liệu từ Zenodo/TCIA; tổng hợp tệp `Tong_hop_dataset_1_Table.xlsx` (6 sheet: dữ liệu, thống kê mô tả, từ điển, lưu ý chất lượng) *(nhóm điền: tự làm hay có dùng công cụ)* | *(nhóm điền)* | *(nhóm điền)* |
+| Tháng 11/2026 – tuần … | Tìm và tải 19 bài báo tham khảo về hút thuốc, mô học, tiên lượng *(nhóm điền)* | *(nhóm điền)* | Không |
+| Tháng 11/2026 – tuần … | *(nhóm điền: các việc khác, ví dụ đọc bài, thảo luận câu hỏi nghiên cứu, thử phân tích bằng Excel/SPSS)* | *(nhóm điền)* | *(nhóm điền)* |
+| 07/12/2026 | Bắt đầu dùng Claude: chọn phương pháp, chạy Kruskal-Wallis, so sánh với bài báo gốc | Nhóm + Claude | Có (xem `prompts/01`) |
+| 07/12/2026 | Đăng ký tài khoản NCI CDAS để xin dữ liệu NLST đầy đủ | *(nhóm điền)* | Hỏi hướng dẫn |
+| 07–08/12/2026 | Phân tích nâng cao, báo cáo gộp, đặt tên đề tài | Nhóm + Claude | Có |
+| 11/12/2026 | Đối chiếu sổ tay, dựng repo, notebook, biểu mẫu 01–08 | Nhóm + Claude | Có (xem `prompts/02`) |
+| 11–13/12/2026 | Rà soát, kiểm chứng trích dẫn, chỉnh sửa biểu mẫu, tạo Release *(nhóm điền)* | *(nhóm điền)* | *(nhóm điền)* |

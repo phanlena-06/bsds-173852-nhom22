@@ -51,6 +51,9 @@ bash run_all.sh                    # Windows không có bash: chạy lần lư�
 - **Đo lường:** thể tích phụ thuộc hãng máy (Philips lớn gấp khoảng 2 lần GE).
 - **Phạm vi lâm sàng:** mô hình dự đoán (AUROC 0,77) là công cụ nghiên cứu, không dùng để xếp giai đoạn thay cho TNM; chưa có kiểm định ngoài.
 
+## Tiến trình dự án
+Dự án bắt đầu từ tháng 10/2026. Bảng tiến trình theo tuần (việc nhóm tự làm và giai đoạn có dùng AI) nằm ở [`docs/08`](docs/08_PROJECT_REFLECTION_TEMPLATE.md), mục 3.
+
 ## Cấu trúc thư mục
 | Thư mục | Nội dung |
 |---|---|
