@@ -19,5 +19,3 @@ Dự án kéo dài từ tháng 10 đến 13/12/2026. AI chỉ được dùng t�
 | 4. Chọn phương pháp, phân tích, viết báo cáo, đặt tên đề tài | 11-12/2026 | Có (Claude) | [01_lap_ke_hoach_va_phan_tich.md](01_lap_ke_hoach_va_phan_tich.md) |
 | 5. Đối chiếu sổ tay, dựng repo, notebook, biểu mẫu, đẩy lên GitHub | 11–12/12/2026 | Có (Claude) | [02_doi_chieu_so_tay_va_hoan_thien_repo.md](02_doi_chieu_so_tay_va_hoan_thien_repo.md) |
 | 6. Rà soát, kiểm chứng, chỉnh sửa, tạo Release | 12–13/12/2026 | Có (Claude, ChatGPT) | |
-
-Prompt được chép nguyên văn (giữ cả lỗi gõ). Phần "Đầu ra AI" chỉ tóm tắt; toàn văn hội thoại có thể xuất từ Claude Projects nếu giảng viên yêu cầu.
