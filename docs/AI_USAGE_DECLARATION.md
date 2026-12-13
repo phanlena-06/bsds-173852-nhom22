@@ -5,7 +5,7 @@ Nhóm cam kết khai báo đầy đủ và trung thực việc sử dụng công
 ## 1. Công cụ đã dùng
 | Công cụ | Phiên bản / nền tảng | Thời gian |
 |---|---|---|
-| Claude (Anthropic), giao diện Claude Projects | Claude Opus | 07/12/2026 – 13/12/2026 |
+| Claude (Anthropic), giao diện Claude Projects | Claude Opus | 07/10/2026 – 13/12/2026 |
 
 Nhóm không dùng ChatGPT, Gemini hay GitHub Copilot. *(Nếu thành viên nào có dùng thêm công cụ khác, cần bổ sung vào bảng trên trước khi nộp.)*
 
